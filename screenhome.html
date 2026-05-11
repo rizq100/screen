@@ -1,0 +1,358 @@
+# FILE 1 — index.html (Screen Login)
+
+```html
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#fff0d9,#ffd8a8,#ffb36b);
+    overflow:hidden;
+}
+
+.circle1{
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#ffb347;
+    border-radius:50%;
+    top:-100px;
+    left:-80px;
+    filter:blur(40px);
+}
+
+.circle2{
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:#ffcc80;
+    border-radius:50%;
+    bottom:-80px;
+    right:-70px;
+    filter:blur(40px);
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    width:400px;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(12px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.container h1{
+    text-align:center;
+    color:#ff7a00;
+    margin-bottom:10px;
+    font-size:38px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:#f5f5f5;
+}
+
+.btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(90deg,#ff7a00,#ffb347);
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="circle1"></div>
+<div class="circle2"></div>
+
+<div class="container">
+
+    <h1>LOGIN</h1>
+    <p class="subtitle">Masukkan akaun anda</p>
+
+    <div class="input-box">
+        <label>Username</label>
+        <input type="text" placeholder="Masukkan username">
+    </div>
+
+    <div class="input-box">
+        <label>Password</label>
+        <input type="password" placeholder="Masukkan password">
+    </div>
+
+    <!-- AUTO PERGI SCREEN 2 -->
+    <button class="btn" onclick="window.location.href='pelawat.html'">
+        LOGIN
+    </button>
+
+</div>
+
+</body>
+</html>
+```
+
+---
+
+# FILE 2 — pelawat.html (Screen Daftar Pelawat)
+
+```html
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar Pelawat</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#fff0d9,#ffd8a8,#ffb36b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:500px;
+    max-width:100%;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.title h1{
+    color:#ff7a00;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#666;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#444;
+}
+
+.input-box input,
+.input-box select{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:#f3f3f3;
+    font-size:15px;
+}
+
+.input-box input:focus,
+.input-box select:focus{
+    outline:none;
+    box-shadow:0 0 8px rgba(255,122,0,0.3);
+    background:white;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(90deg,#ff7a00,#ffb347);
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">
+        <h1>DAFTAR PELAWAT</h1>
+        <p>Sila isi maklumat pelawat</p>
+    </div>
+
+    <div class="input-box">
+        <label>Nama Pelawat</label>
+        <input type="text" placeholder="Masukkan nama">
+    </div>
+
+    <div class="input-box">
+        <label>Tujuan</label>
+        <select>
+            <option>Jumpa Guru</option>
+            <option>Ambil Pelajar</option>
+            <option>Penghantaran Barang</option>
+            <option>Lain-lain</option>
+        </select>
+    </div>
+
+    <div class="input-box">
+        <label>Tempat</label>
+        <input type="text" placeholder="Contoh: Pejabat Sekolah">
+    </div>
+
+    <div class="input-box">
+        <label>Masa</label>
+        <input type="time">
+    </div>
+
+    <!-- AUTO PERGI SCREEN 3 -->
+    <button class="btn" onclick="window.location.href='screen3.html'">
+        HANTAR
+    </button>
+
+</div>
+
+</body>
+</html>
+```
+
+---
+
+# FILE 3 — screen3.html (Kosong Dulu)
+
+```html
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Screen 3</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#fff0d9,#ffd8a8,#ffb36b);
+    font-family:Arial,sans-serif;
+}
+
+.box{
+    background:white;
+    padding:60px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+h1{
+    color:#ff7a00;
+}
+
+p{
+    color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>SCREEN 3</h1>
+    <p>Kosong dulu 😊</p>
+</div>
+
+</body>
+</html>
+```
+
+---
+
+# CARA GUNA
+
+1. Copy setiap coding ikut nama file.
+2. Save sebagai:
+
+   * `index.html`
+   * `pelawat.html`
+   * `screen3.html`
+3. Letak semua file dalam folder yang sama.
+4. Buka `index.html`
+
+Flow website:
+
+* Login → pergi Screen 2
+* Hantar Daftar Pelawat → pergi Screen 3 🔥
